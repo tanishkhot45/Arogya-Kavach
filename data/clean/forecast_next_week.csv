@@ -1,0 +1,199 @@
+pred_week_start,state,disease,pred_cases,pred_deaths
+2025-07-14,Andhra Pradesh,Acute Diarrheal Disease,19,0
+2025-03-17,Andhra Pradesh,Diarrheal Disease,7,1
+2024-09-02,Andhra Pradesh,Disease,2390,38
+2024-09-02,Andhra Pradesh,Disease Acute Diarrheal,24,0
+2025-03-10,Andhra Pradesh,Poisoning,25,21
+2024-04-22,Arunachal Pradesh,Food,7,0
+2024-06-24,Assam,Acute Diarrheal,35,0
+2025-06-02,Assam,Chickenpox,8,1
+2025-03-03,Assam,Diarrheal Disease,2419,1
+2024-05-06,Assam,Disease,20,18
+2024-08-19,Assam,Disease Acute Diarrheal,19,0
+2024-08-12,Assam,Encephalitis,2493,39
+2023-08-21,Assam,Encephalitis Acute Diarrheal,46,0
+2024-05-06,Assam,Food,18,0
+2025-06-30,Assam,Food Poisoning,121,0
+2025-06-02,Assam,Hepatitis A,13,2
+2025-05-19,Assam,Malaria,9,0
+2024-11-04,Assam,Measles,51,0
+2025-02-24,Assam,Poisoning,53,0
+2024-09-16,Assam,Poisoning Acute Diarrheal,14,0
+2024-11-25,Assam,Poisoning Food,39,0
+2025-03-10,Assam,Rabies,3,3
+2025-06-23,Assam,Unspecified,25,2
+2025-04-21,Bihar,Chickenpox,36,0
+2025-03-03,Bihar,Measles,20,0
+2025-03-24,Bihar,Rash,19,0
+2025-03-10,Bihar,Rash Fever With,11,0
+2024-07-29,Chhattisgarh,Acute Diarrheal,25,0
+2025-07-14,Chhattisgarh,Acute Diarrheal Disease,38,29
+2025-01-06,Chhattisgarh,Diarrheal Disease,44,4
+2024-08-19,Chhattisgarh,Disease,44,34
+2024-09-02,Chhattisgarh,Disease Acute Diarrheal,18,0
+2024-07-22,Chhattisgarh,Disease Cholera,77,0
+2024-07-22,Chhattisgarh,Disease Measles,9,0
+2024-05-20,Chhattisgarh,Food,51,0
+2024-11-25,Chhattisgarh,Measles,21,7
+2025-03-10,Chhattisgarh,Poisoning,52,14
+2025-06-23,Chhattisgarh,Unspecified,35,35
+2024-06-10,Gujarat,Acute Diarrheal,810,0
+2025-03-24,Gujarat,Cholera,136,5
+2025-04-14,Gujarat,Diarrheal Disease,19,0
+2024-07-29,Gujarat,Disease,16,1
+2024-06-17,Gujarat,Disease Acute Diarrheal,12,0
+2025-05-26,Gujarat,Hepatitis A,21,0
+2025-03-24,Gujarat,Measles,5,0
+2024-12-16,Gujarat,Poisoning,8,0
+2024-04-22,Gujarat,Poisoning Acute Diarrheal,62,0
+2025-06-23,Gujarat,Unspecified,16,3
+2024-12-16,Haryana,Chickenpox,25,0
+2024-10-14,Haryana,Unspecified,28,28
+2024-06-17,Jammu and Kashmir,Acute Diarrheal,18,0
+2025-05-26,Jammu and Kashmir,Chickenpox,135,0
+2023-10-23,Jammu and Kashmir,Dengue,13,0
+2025-06-16,Jammu and Kashmir,Hepatitis A,22,2
+2024-04-01,Jammu and Kashmir,Mumps,8,0
+2025-01-06,Jammu and Kashmir,Unspecified,5,1
+2024-07-29,Jharkhand,Acute Diarrheal,13,0
+2025-07-14,Jharkhand,Acute Diarrheal Disease,20,16
+2025-06-02,Jharkhand,Chickenpox,16,1
+2024-09-23,Jharkhand,Dengue,16,1
+2024-11-18,Jharkhand,Diarrheal Disease,2791,40
+2024-08-19,Jharkhand,Disease,2201,11
+2024-08-19,Jharkhand,Disease Acute Diarrheal,82,2
+2024-07-29,Jharkhand,Disease Malaria,42,0
+2025-05-05,Jharkhand,Food Poisoning,16,0
+2025-07-07,Jharkhand,Malaria,17,0
+2025-04-14,Jharkhand,Measles,8,0
+2024-12-16,Jharkhand,Poisoning,13,5
+2025-03-31,Jharkhand,Rash,67,0
+2025-07-07,Jharkhand,Unspecified,14,1
+2024-06-24,Karnataka,Acute Diarrheal,49,0
+2025-02-03,Karnataka,Chickenpox,7,0
+2025-02-03,Karnataka,Chikungunya,34,5
+2024-12-23,Karnataka,Cholera,12,0
+2024-06-03,Karnataka,Dengue,19,16
+2025-03-03,Karnataka,Diarrheal Disease,18,2
+2024-08-26,Karnataka,Disease,4273,70
+2024-08-26,Karnataka,Disease Acute Diarrheal,98,2
+2024-04-22,Karnataka,Disease Food,20,0
+2024-01-01,Karnataka,Food,97,0
+2025-07-21,Karnataka,Food Poisoning,24,3
+2024-03-04,Karnataka,Forest Disease,22,8
+2024-10-28,Karnataka,Leptospirosis,15,0
+2024-11-25,Karnataka,Mumps,2530,44
+2025-03-24,Karnataka,Poisoning,17,0
+2024-06-03,Karnataka,Poisoning Acute Diarrheal,82,0
+2024-11-18,Karnataka,Poisoning Food,23,0
+2024-02-26,Karnataka,Rabies,2,1
+2025-06-23,Karnataka,Unspecified,30,2
+2024-07-29,Kerala,Acute Diarrheal,11,0
+2025-07-14,Kerala,Acute Diarrheal Disease,43,0
+2025-03-10,Kerala,Chickenpox,37,0
+2025-06-30,Kerala,Dengue,37,3
+2025-03-24,Kerala,Diarrheal Disease,68,13
+2024-06-17,Kerala,Disease,11,11
+2024-05-06,Kerala,Disease Acute Diarrheal,89,0
+2024-04-29,Kerala,Disease Food,109,0
+2024-02-12,Kerala,Disease Hepatitis A,52,0
+2025-02-24,Kerala,Fever,22,0
+2024-06-10,Kerala,Food,70,0
+2025-07-21,Kerala,Food Poisoning,33,2
+2025-07-14,Kerala,Hepatitis A,12,9
+2025-04-14,Kerala,Hepatitis A Food,21,0
+2024-03-11,Kerala,Measles,10,0
+2025-04-28,Kerala,Mpox,6,0
+2025-05-19,Kerala,Mumps,68,0
+2025-02-24,Kerala,Mumps Food,150,0
+2025-04-14,Kerala,Poisoning,55,19
+2024-01-15,Kerala,Poisoning Acute Diarrheal,21,2
+2024-05-06,Kerala,Poisoning Dengue,13,0
+2025-04-14,Kerala,Poisoning Food,68,0
+2025-07-07,Kerala,Unspecified,11,1
+2024-07-22,Madhya Pradesh,Acute Diarrheal,67,2
+2025-07-14,Madhya Pradesh,Acute Diarrheal Disease,117,37
+2025-04-21,Madhya Pradesh,Chickenpox,27,0
+2024-12-16,Madhya Pradesh,Chikungunya,80,0
+2024-11-11,Madhya Pradesh,Cholera,22,0
+2025-06-30,Madhya Pradesh,Dengue,8,0
+2025-04-07,Madhya Pradesh,Diarrheal Disease,25,1
+2025-02-10,Madhya Pradesh,Diarrheal Disease Acute,16,0
+2024-09-09,Madhya Pradesh,Disease,2279,6
+2024-08-12,Madhya Pradesh,Disease Acute Diarrheal,50,0
+2023-10-02,Madhya Pradesh,Disease Dengue,165,0
+2024-03-04,Madhya Pradesh,Fever With,7,0
+2024-04-29,Madhya Pradesh,Food,11,1
+2024-05-20,Madhya Pradesh,Leptospirosis,12,2
+2024-10-21,Madhya Pradesh,Malaria,10,4
+2025-05-05,Madhya Pradesh,Measles,14,1
+2024-12-09,Madhya Pradesh,Mumps,29,1
+2025-04-21,Madhya Pradesh,Poisoning,16,1
+2024-03-04,Madhya Pradesh,Rash,41,15
+2025-07-14,Madhya Pradesh,Scrub Typhus,9,1
+2025-06-23,Madhya Pradesh,Unspecified,61,7
+2024-08-19,Maharashtra,Acute Diarrheal,131,0
+2024-06-10,Maharashtra,Chickenpox,12,0
+2024-12-30,Maharashtra,Chikungunya,8,1
+2024-09-30,Maharashtra,Cholera,2423,1
+2025-06-02,Maharashtra,Dengue,14,1
+2025-04-14,Maharashtra,Diarrheal Disease,33,16
+2024-07-29,Maharashtra,Disease,2267,37
+2024-07-22,Maharashtra,Disease Acute Diarrheal,17,0
+2024-04-15,Maharashtra,Disease Dengue,10,0
+2023-09-04,Maharashtra,Fever,25,3
+2024-04-29,Maharashtra,Food,24,0
+2025-05-12,Maharashtra,Food Poisoning,6,1
+2025-05-26,Maharashtra,Hepatitis A,35,1
+2024-11-18,Maharashtra,Leptospirosis,6,0
+2024-12-16,Maharashtra,Malaria,7,0
+2025-01-27,Maharashtra,Measles,29,0
+2025-04-14,Maharashtra,Poisoning,64,0
+2022-01-17,Maharashtra,States Have Been Public Domain And,21,4
+2025-06-23,Maharashtra,Unspecified,14,8
+2024-08-26,Maharashtra,Zika Virus,2513,44
+2024-09-16,Odisha,Acute Diarrheal,49,0
+2025-07-14,Odisha,Acute Diarrheal Disease,100,0
+2025-02-17,Odisha,Diarrheal Disease,2343,14
+2025-02-10,Odisha,Diarrheal Disease Acute,120,0
+2024-09-16,Odisha,Disease,7030,2
+2024-08-19,Odisha,Disease Acute,15,1
+2024-09-16,Odisha,Disease Acute Diarrheal,12,0
+2024-05-20,Odisha,Disease Food,10,0
+2025-07-14,Odisha,Food Poisoning,27,2
+2025-07-21,Odisha,Hepatitis A,13,0
+2025-04-21,Odisha,Poisoning,26,4
+2024-09-09,Odisha,Poisoning Acute Diarrheal,24,0
+2024-06-10,Odisha,Poisoning Food,19,0
+2025-06-23,Odisha,Unspecified,21,19
+2024-07-22,Punjab,Disease,7,7
+2024-07-22,Punjab,Disease Acute Diarrheal,119,0
+2024-08-05,Punjab,Unspecified,13,8
+2025-03-10,Rajasthan,Poisoning,16,10
+2024-07-08,Tamil Nadu,Acute Diarrheal,72,0
+2025-06-16,Tamil Nadu,Chickenpox,16,2
+2025-06-02,Tamil Nadu,Dengue,26,1
+2025-03-31,Tamil Nadu,Diarrheal Disease,78,0
+2024-08-26,Tamil Nadu,Disease,2293,37
+2024-06-17,Tamil Nadu,Disease Acute Diarrheal,76,1
+2025-06-16,Tamil Nadu,Food Poisoning,16,12
+2025-04-07,Tamil Nadu,Hepatitis A,11,0
+2025-04-07,Tamil Nadu,Mumps,24,1
+2025-03-10,Tamil Nadu,Mumps Acute,15,0
+2025-04-21,Tamil Nadu,Poisoning,21,0
+2025-06-23,Tamil Nadu,Unspecified,35,35
+2023-11-20,Uttar Pradesh,Acute Diarrheal,121,0
+2024-11-18,Uttar Pradesh,Covid- Reporting Can Be,26,15
+2024-12-30,Uttar Pradesh,Diarrheal Disease,91,0
+2024-09-02,Uttar Pradesh,Disease,2105,36
+2024-07-29,Uttar Pradesh,Disease Acute Diarrheal,43,3
+2025-07-21,Uttar Pradesh,Food Poisoning,9,6
+2024-12-09,Uttar Pradesh,Measles,18,0
+2024-08-12,Uttar Pradesh,Poisoning,2427,9
+2024-04-08,Uttar Pradesh,Poisoning Acute Diarrheal,14,2
+2024-05-20,Uttar Pradesh,States Have Been On Public Domain And,28,10
+2023-05-22,Uttar Pradesh,States Have Been Public Domain And,26,10
+2024-10-14,Uttar Pradesh,Unspecified,27,4
+2025-03-17,West Bengal,Diarrheal Disease,2623,13
+2024-09-16,West Bengal,Disease,2358,38
+2025-03-10,West Bengal,Poisoning,2993,4
